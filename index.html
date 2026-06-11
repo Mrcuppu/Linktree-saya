@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meagan Explores - Links</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Reset Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9f9f9; /* Background luar (untuk PC) */
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Kontainer Utama (Bentuk HP) */
+        .container {
+            width: 100%;
+            max-width: 414px; /* Ukuran standar layar HP */
+            background-color: #242B33; /* Warna gelap bagian bawah */
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Latar Belakang Biru Pucat di Atas */
+        .top-bg {
+            background-color: #687b89;
+            height: 240px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        /* Tempat Ilustrasi Garis (Tangan) */
+        .line-art {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 24px;
+            letter-spacing: 5px;
+            /* Kamu bisa mengganti teks ini dengan tag <img> ilustrasi kamu sendiri */
+        }
+
+        /* Area Konten Utama */
+        .content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 170px; /* Mengatur posisi agar foto berada di tengah perbatasan warna */
+            padding: 0 25px 40px 25px;
+        }
+
+        /* Foto Profil */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #ccc; /* Warna sementara jika foto tidak ada */
+            border: 2px solid #1a1e23; /* Border tipis gelap */
+            object-fit: cover;
+            margin-bottom: 20px;
+            /* Silakan ganti src pada HTML di bawah dengan link foto aslimu */
+        }
+
+        /* Nama dan Subtitle */
+        h1 {
+            font-family: 'Playfair Display', serif; /* Font elegan */
+            font-weight: 400;
+            color: #d8d8d8;
+            font-size: 25px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+            text-shadow: -2px 2px 5px black;
+        }
+
+        p.subtitle {
+            color: #a0a0a0;
+            font-size: 9px;
+            font-weight: 500;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        /* Ikon Media Sosial */
+        .social-icons {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+
+        .social-icons a {
+            color: #d8d8d8;
+            text-shadow: -2px 2px 3px black;
+            font-size: 18px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #ffffff;
+            text-shadow: 0px 0px 3px white;
+            font-size: 18px;
+            transition: all 0.4s ease-in-out;
+            transform: translateY(-2px);
+        }
+
+        /* Kumpulan Tombol Link */
+        .links-container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .links-container:hover {
+            font-weight:bold;
+        }
+
+        .link-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #CECECE; /* Warna abu-abu terang */
+            color: #2a2a2a; /* Warna teks gelap */
+            text-decoration: none;
+            padding: 16px 20px;
+            border-radius: 30px; /* Bentuk pil */
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: -1px 1px 4px black;
+        }
+
+        .link-btn:hover {
+            background-color: #FFFFFF;
+            transform: translateY(-2px); /* Efek naik sedikit saat disentuh */
+            font-weight: bold;
+            color: #006968;
+        }
+        
+        .special-icon {
+            font-size: 10px;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="top-bg">
+            <div class="line-art">  الله</div>
+        </div>
+
+        <div class="content">
+            <img src="butco.jpg" alt="Profile Picture" class="profile-img">
+
+            <h1>Studio Explores</h1>
+            <p class="subtitle">Games + Creator</p>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/14dQ9QC9jfb/"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/vinnnoise_?igsh=MXByeXRvejdtaXFiNA=="><i class="fab fa-instagram"></i></a>
+                <!-- SVG TikTok -->
+                  <a href="https://www.tiktok.com/@butcoxp" title="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                    </a>
+                <a href="https:youtube.com/@butcoxp"><i class="fab fa-youtube"></i></a>
+                    <a href="https://sociabuzz.com/butcoxp" title="Support Me">
+                 <i class="fab fa-google-wallet"></i></a>
+
+
+
+            </div>
+
+            <div class="links-container">
+                <a href="#" class="link-btn">
+                    <span class="special-icon">✦</span> BOOK A SESSION <span class="special-icon">✦</span>
+                </a>
+                <a href="#" class="link-btn">AMAZON STOREFRONT /<br>STYLE YOUR SESSION</a>
+                <a href="#" class="link-btn">GIFT CERTIFICATES</a>
+                <a href="#" class="link-btn">SESSION INFO</a>
+                <a href="#" class="link-btn">PORTFOLIO</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
